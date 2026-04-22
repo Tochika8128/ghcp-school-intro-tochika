@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="徳島県神山町にある神山まるごと高専を、テクノロジー×アートの世界観で紹介する非公式ファンメイドサイトです。" />
+  <title>神山まるごと高専 紹介（非公式ファンメイド）</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700&family=Noto+Sans+JP:wght@400;700&family=Caveat&display=swap">
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#hero">本文へスキップ</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="site-logo" href="#hero" aria-label="神山まるごと高専 紹介ページ トップへ">
+        <svg class="logo-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <path d="M16 28s-10-6.5-10-14a6 6 0 0 1 10-4.5A6 6 0 0 1 26 14c0 7.5-10 14-10 14z" fill="#ff8ec1"/>
+        </svg>
+        <span class="site-logo__text">神山まるごと高専<small>紹介サイト</small></span>
+      </a>
+
+      <nav class="site-nav" aria-label="メイン">
+        <ul class="site-nav__list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#features">学びの特色</a></li>
+          <li><a href="#campus">キャンパス・寮</a></li>
+          <li><a href="#admissions">入試</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#contact">アクセス</a></li>
+        </ul>
+      </nav>
+
+      <button id="hamburger" class="hamburger" type="button"
+              aria-label="メニューを開く" aria-expanded="false" aria-controls="nav-overlay">
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+        <span class="hamburger__bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <div id="nav-overlay" class="nav-overlay" hidden>
+    <nav aria-label="モバイルメニュー">
+      <ul class="nav-overlay__list">
+        <li><a href="#about">About</a></li>
+        <li><a href="#features">学びの特色</a></li>
+        <li><a href="#campus">キャンパス・寮</a></li>
+        <li><a href="#admissions">入試</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">アクセス</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero__decor" aria-hidden="true">
+        <svg class="decor-heart decor-heart--a" viewBox="0 0 32 32"><path d="M16 28s-10-6.5-10-14a6 6 0 0 1 10-4.5A6 6 0 0 1 26 14c0 7.5-10 14-10 14z" fill="#ffd1e8"/></svg>
+        <svg class="decor-heart decor-heart--b" viewBox="0 0 32 32"><path d="M16 28s-10-6.5-10-14a6 6 0 0 1 10-4.5A6 6 0 0 1 26 14c0 7.5-10 14-10 14z" fill="#b388eb" opacity=".55"/></svg>
+        <svg class="decor-sakura" viewBox="0 0 40 40">
+          <g fill="#ffb6d5">
+            <ellipse cx="20" cy="8" rx="5" ry="7"/>
+            <ellipse cx="32" cy="16" rx="7" ry="5"/>
+            <ellipse cx="28" cy="30" rx="5" ry="7"/>
+            <ellipse cx="12" cy="30" rx="5" ry="7"/>
+            <ellipse cx="8" cy="16" rx="7" ry="5"/>
+          </g>
+          <circle cx="20" cy="20" r="3" fill="#fff5fb"/>
+        </svg>
+      </div>
+
+      <div class="container hero__inner">
+        <span class="badge badge--unofficial">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1l2 4.5 5 .5-3.7 3.4 1.1 5L8 12l-4.4 2.4 1.1-5L1 6l5-.5L8 1z" fill="#ff8ec1"/></svg>
+          非公式ファンメイドサイト
+        </span>
+        <h1 id="hero-title" class="hero__title">
+          テクノロジー×アートで、<br />未来をデザインする学校。
+        </h1>
+        <p class="hero__lead">
+          徳島県神山町。山あいの小さな町から、ものづくりとデザイン、起業家精神を学ぶ
+          <span class="script-accent">5年間</span>がはじまる。
+        </p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#about">学校を知る</a>
+          <a class="btn btn--ghost" href="#contact">お問い合わせ</a>
+        </div>
+        <p class="hero__note">
+          このページは学校を応援する有志による非公式ファンメイドです。
+          公式情報は
+          <a href="https://kamiyama.ac.jp/" target="_blank" rel="noopener noreferrer">公式サイト</a>
+          をご確認ください。
+        </p>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section--cream" aria-labelledby="about-title">
+      <div class="container">
+        <p class="eyebrow">About</p>
+        <h2 id="about-title" class="section__title fade-up">神山まるごと高専って？</h2>
+        <p class="section__lead fade-up">
+          徳島県神山町に拠点を置く、15歳から学ぶ5年制・全寮制の高等専門学校。
+          自然に囲まれたキャンパスで、テクノロジーとデザイン、そして起業家精神を一体で学びます。
+        </p>
+
+        <div class="card-grid card-grid--3">
+          <article class="card fade-up">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="#ffd1e8"/><path d="M10 18l4 4 8-10" stroke="#5a3a4f" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="card__title">学ぶ</h3>
+            <p>テクノロジーとアートを横断するカリキュラムで、つくる力と考える力を育てます。</p>
+          </article>
+          <article class="card fade-up">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="#c8f4e1"/><path d="M16 8v16M8 16h16" stroke="#5a3a4f" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="card__title">暮らす</h3>
+            <p>全寮制ならではの濃い時間。仲間と過ごす毎日が、いちばんの学び場になります。</p>
+          </article>
+          <article class="card fade-up">
+            <div class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="12" fill="#e9d8ff"/><path d="M10 22l6-12 6 12H10z" fill="#5a3a4f"/></svg>
+            </div>
+            <h3 class="card__title">つくる</h3>
+            <p>地域・社会とつながるプロジェクトで、自分のアイデアをかたちにしていきます。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 学びの特色 -->
+    <section id="features" class="section" aria-labelledby="features-title">
+      <div class="container">
+        <p class="eyebrow">Curriculum</p>
+        <h2 id="features-title" class="section__title fade-up">3つの学びの特色</h2>
+        <p class="section__lead fade-up">
+          テクノロジー、デザイン、起業家精神。3つを一気通貫で学ぶカリキュラムが特徴です。
+        </p>
+
+        <div class="card-grid card-grid--3">
+          <article class="feature-card fade-up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><rect x="6" y="10" width="36" height="24" rx="3" fill="#ffd1e8"/><rect x="6" y="10" width="36" height="6" rx="3" fill="#ff8ec1"/><circle cx="10" cy="13" r="1.2" fill="#fff"/><circle cx="14" cy="13" r="1.2" fill="#fff"/><path d="M16 36h16M20 34v4M28 34v4" stroke="#5a3a4f" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>テクノロジー</h3>
+            <p>プログラミングやデータの基礎から、AI・ものづくりまで。手を動かして学ぶ。</p>
+          </article>
+
+          <article class="feature-card fade-up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="18" fill="#c8f4e1"/><path d="M16 30c4-10 12-10 16 0" stroke="#5a3a4f" stroke-width="2.5" fill="none" stroke-linecap="round"/><circle cx="20" cy="20" r="2" fill="#5a3a4f"/><circle cx="28" cy="20" r="2" fill="#5a3a4f"/></svg>
+            </div>
+            <h3>デザイン</h3>
+            <p>表現と設計の両軸でデザインを学び、伝える力・かたちにする力を磨く。</p>
+          </article>
+
+          <article class="feature-card fade-up">
+            <div class="feature-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 48 48"><path d="M24 6l5 12 13 1-10 8 3 13-11-7-11 7 3-13L6 19l13-1z" fill="#e9d8ff"/><path d="M24 6l5 12 13 1-10 8 3 13-11-7-11 7 3-13L6 19l13-1z" stroke="#b388eb" stroke-width="1.5" fill="none"/></svg>
+            </div>
+            <h3>起業家精神</h3>
+            <p>「自分でやってみる」を後押し。アイデアを社会に届ける道筋を実践で学ぶ。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- キャンパス・寮 -->
+    <section id="campus" class="section section--cream" aria-labelledby="campus-title">
+      <div class="container">
+        <p class="eyebrow">Campus & Dorm</p>
+        <h2 id="campus-title" class="section__title fade-up">キャンパス・寮ライフ</h2>
+        <p class="section__lead fade-up">
+          山と川に抱かれたキャンパスで、24時間が学び時間。寮で過ごす日々が、新しい挑戦の土台になります。
+        </p>
+
+        <div class="tile-grid">
+          <figure class="tile fade-up">
+            <svg viewBox="0 0 200 140" aria-hidden="true">
+              <rect width="200" height="140" fill="#c8f4e1"/>
+              <path d="M0 100 L40 60 L80 100 L120 50 L160 100 L200 70 L200 140 L0 140 Z" fill="#9be0c1"/>
+              <circle cx="155" cy="35" r="14" fill="#fff5fb"/>
+            </svg>
+            <figcaption>自然豊かな立地</figcaption>
+          </figure>
+          <figure class="tile fade-up">
+            <svg viewBox="0 0 200 140" aria-hidden="true">
+              <rect width="200" height="140" fill="#ffd1e8"/>
+              <rect x="40" y="50" width="120" height="70" fill="#fff5fb"/>
+              <polygon points="40,50 100,20 160,50" fill="#ff8ec1"/>
+              <rect x="60" y="80" width="20" height="40" fill="#ffd1e8"/>
+              <rect x="120" y="80" width="20" height="40" fill="#ffd1e8"/>
+            </svg>
+            <figcaption>木の温もりの校舎</figcaption>
+          </figure>
+          <figure class="tile fade-up">
+            <svg viewBox="0 0 200 140" aria-hidden="true">
+              <rect width="200" height="140" fill="#e9d8ff"/>
+              <rect x="20" y="50" width="70" height="70" fill="#fff5fb"/>
+              <rect x="110" y="40" width="70" height="80" fill="#fff5fb"/>
+              <rect x="35" y="65" width="15" height="15" fill="#b388eb"/>
+              <rect x="60" y="65" width="15" height="15" fill="#b388eb"/>
+              <rect x="125" y="55" width="15" height="15" fill="#b388eb"/>
+              <rect x="150" y="55" width="15" height="15" fill="#b388eb"/>
+            </svg>
+            <figcaption>仲間と暮らす寮</figcaption>
+          </figure>
+          <figure class="tile fade-up">
+            <svg viewBox="0 0 200 140" aria-hidden="true">
+              <rect width="200" height="140" fill="#fff0c4"/>
+              <circle cx="60" cy="80" r="22" fill="#ff8ec1"/>
+              <circle cx="100" cy="70" r="22" fill="#b388eb"/>
+              <circle cx="140" cy="80" r="22" fill="#9be0c1"/>
+            </svg>
+            <figcaption>地域とのつながり</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 入試 -->
+    <section id="admissions" class="section" aria-labelledby="admissions-title">
+      <div class="container">
+        <p class="eyebrow">Admissions</p>
+        <h2 id="admissions-title" class="section__title fade-up">入試の流れ</h2>
+        <p class="section__lead fade-up">
+          詳細な日程・募集要項は公式サイトをご確認ください。ここではイメージのみご紹介します。
+        </p>
+
+        <ol class="timeline">
+          <li class="timeline__item fade-up">
+            <span class="timeline__step">01</span>
+            <h3>出願</h3>
+            <p>必要書類を準備し、オンラインで出願します。</p>
+          </li>
+          <li class="timeline__item fade-up">
+            <span class="timeline__step">02</span>
+            <h3>1次選考</h3>
+            <p>書類を中心に、学びへの姿勢や興味関心を確認します。</p>
+          </li>
+          <li class="timeline__item fade-up">
+            <span class="timeline__step">03</span>
+            <h3>2次選考</h3>
+            <p>面談やワークを通じて、対話の中で自分を表現します。</p>
+          </li>
+          <li class="timeline__item fade-up">
+            <span class="timeline__step">04</span>
+            <h3>合格・入学</h3>
+            <p>合格者は寮生活の準備をして、4月の入学を迎えます。</p>
+          </li>
+        </ol>
+
+        <p class="cta-row fade-up">
+          <a class="btn btn--primary" href="https://kamiyama.ac.jp/" target="_blank" rel="noopener noreferrer">
+            公式サイトで募集要項を見る
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <!-- News -->
+    <section id="news" class="section section--cream" aria-labelledby="news-title">
+      <div class="container">
+        <p class="eyebrow">News</p>
+        <h2 id="news-title" class="section__title fade-up">お知らせ</h2>
+        <p class="section__lead fade-up">最新のお知らせをお届けします（ダミーデータです）。</p>
+
+        <div id="news-list" class="news-list fade-up" aria-live="polite">
+          <p class="news-list__loading">お知らせを読み込んでいます…</p>
+        </div>
+
+        <noscript>
+          <p class="news-list__fallback">
+            JavaScriptを有効にすると、最新のお知らせを読み込めます。
+          </p>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- アクセス・お問い合わせ -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container">
+        <p class="eyebrow">Access & Contact</p>
+        <h2 id="contact-title" class="section__title fade-up">アクセス・お問い合わせ</h2>
+
+        <div class="contact-grid">
+          <div class="contact-info fade-up">
+            <h3>所在地</h3>
+            <p>〒771-3310<br />徳島県名西郡神山町（詳細は公式サイト参照）</p>
+            <h3>最寄り</h3>
+            <p>徳島市内からバスで約1時間。<br />空港・新幹線駅からの送迎情報は公式案内をご確認ください。</p>
+            <h3>お問い合わせ（このサイトについて）</h3>
+            <p>
+              <a class="btn btn--ghost" href="mailto:fanmade@example.com">fanmade@example.com</a>
+            </p>
+            <p class="text-muted">※ 学校への直接のお問い合わせは公式サイトの窓口をご利用ください。</p>
+          </div>
+
+          <figure class="map-placeholder fade-up" aria-label="神山町周辺の概念図">
+            <svg viewBox="0 0 320 240" role="img" aria-hidden="true">
+              <rect width="320" height="240" fill="#fff5fb"/>
+              <path d="M0 180 Q80 120 160 160 T320 140 L320 240 L0 240 Z" fill="#c8f4e1"/>
+              <path d="M0 200 Q100 160 200 190 T320 180" stroke="#9be0c1" stroke-width="3" fill="none"/>
+              <circle cx="180" cy="130" r="8" fill="#ff8ec1"/>
+              <path d="M180 130 L180 110" stroke="#ff8ec1" stroke-width="3"/>
+              <text x="190" y="115" font-family="Quicksand" font-size="14" fill="#5a3a4f">神山</text>
+            </svg>
+            <figcaption>※ あくまで概念図です</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__title">
+        <svg viewBox="0 0 32 32" aria-hidden="true" width="20" height="20"><path d="M16 28s-10-6.5-10-14a6 6 0 0 1 10-4.5A6 6 0 0 1 26 14c0 7.5-10 14-10 14z" fill="#ff8ec1"/></svg>
+        神山まるごと高専 紹介サイト
+      </p>
+      <p class="site-footer__note">
+        当サイトは学校を応援する有志による<strong>非公式ファンメイド</strong>です。
+        正確な情報は
+        <a href="https://kamiyama.ac.jp/" target="_blank" rel="noopener noreferrer">公式サイト</a>
+        をご確認ください。
+      </p>
+      <p class="site-footer__copy">© 2026 Fanmade Site. Not affiliated with Kamiyama Marugoto College of Technology.</p>
+    </div>
+  </footer>
+
+  <script src="./assets/js/main.js" defer></script>
+</body>
+</html>
